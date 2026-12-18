@@ -85,3 +85,6 @@ See `docs/evaluation_report.md` for the full report and failure analysis.
 ## How I used AI tools
 
 I used Claude as a coding assistant. I worked out the flow and the scoring approach with it, then built the project cell by cell in the notebook, ran every step myself, and made changes when things broke (for example the timeout increase after Gemini Flash returned 504s, and prompt v3 after reading the v2 mistakes). The evaluation numbers come from my own runs on my machine. I can explain every design decision in the walkthrough.
+
+## Demo video
+https://drive.google.com/file/d/1hp8245_fJISXOPybeYjL6pRA-dD9nnOv/view?usp=sharing
