@@ -1,0 +1,8 @@
+{
+  "clarify": "Hi {name}, thanks for reaching out to {business}! So we can point you to the right person, could you share {questions}?",
+  "book_meeting": "Hi {name}, thanks for the details about your {need}. We'd like to set up a free 30-minute consultation on Google Meet. Available slots:\n{slots}\nJust reply with 1, 2 or 3.",
+  "meeting_confirmed": "You're booked for {slot} (Google Meet: {link}). A consultant from {business} will join you then.",
+  "follow_up": "Hi {name}, thanks for your interest in a {need}. When you get a moment, could you share a rough budget and when you'd like to start? Happy to help either way.",
+  "nurture": "Hi {name}, thanks for getting in touch with {business}. We'll share the occasional useful update. Reply STOP anytime and we won't message again.",
+  "handover_ack": "Hi {name}, thank you for your message. A member of our team will get back to you personally."
+}
